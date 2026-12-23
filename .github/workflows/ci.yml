@@ -7,5 +7,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        gcc "$GITHUB_WORKSPACE/main.c" -o app
-      - run: echo "Build successful"
+
+      - name: Build C program
+        run: gcc main.c -o app
