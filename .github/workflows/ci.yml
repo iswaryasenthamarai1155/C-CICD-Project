@@ -1,0 +1,11 @@
+name: C Pipeline
+
+on: push
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gcc main.c -o app
+      - run: echo "Build successful"
